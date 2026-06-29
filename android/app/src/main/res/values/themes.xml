@@ -1,0 +1,5 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <style name="Base.Theme.WhatsAppRecorder" parent="Theme.Material3.DayNight.NoActionBar">
+    </style>
+    <style name="Theme.WhatsAppRecorder" parent="Base.Theme.WhatsAppRecorder" />
+</resources>

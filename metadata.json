@@ -1,0 +1,6 @@
+{
+  "name": "WhatsApp Call Recorder Studio",
+  "description": "Android WhatsApp Call Recorder with interactive simulator, source code exports, and configuration files.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
